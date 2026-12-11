@@ -11,10 +11,10 @@ elif grep -qi "microsoft" /proc/version 2>/dev/null; then
   echo "   若 AI 工具安装在 Windows 端，路径可能在 /mnt/c/Users/$USER/ 下"
 fi
 
-REPO_BASE="https://raw.githubusercontent.com/sunyue/scholar-kit/main"
-REPO_ARCHIVE="https://github.com/sunyue/scholar-kit/archive/refs/heads/main.tar.gz"
+REPO_BASE="https://raw.githubusercontent.com/9sunrise9/scholar-kit/main"
+REPO_ARCHIVE="https://github.com/9sunrise9/scholar-kit/archive/refs/heads/main.tar.gz"
 
-ALL_SKILLS=("academic-writing-project-builder" "paper-style-distiller" "style-guided-academic-writer" "scientific-drawing" "writing-style-check" "draft-placeholder-filler" "ppt-svg-designer")
+ALL_SKILLS=("academic-writing-project-builder" "paper-style-distiller" "style-guided-academic-writer" "scientific-drawing" "writing-style-check" "draft-placeholder-filler" "ppt-svg-designer" "ppt-page-selector")
 SKILL_DESCS=(
   "academic-writing-project-builder  — 学术写作项目初始化 + Markdown → docx / LaTeX 转换"
   "paper-style-distiller            — 论文风格蒸馏（词汇/句型/逻辑/时态）"
@@ -23,6 +23,7 @@ SKILL_DESCS=(
   "writing-style-check  — 学术正文风格检查与修改建议"
   "draft-placeholder-filler — 正文草稿【】占位符语义填充与改写"
   "ppt-svg-designer     — 按 PowerPoint 模板制作可编辑 SVG 配图"
+  "ppt-page-selector    — 按论述目的选页，给出复用/改造/重做与材料缺口"
 )
 
 TOOL_NAMES=("Claude Code" "OpenCode" "Codex CLI" "GitHub Copilot")
@@ -59,6 +60,7 @@ skill_deps() {
     writing-style-check)  echo "curl tar python3" ;;
     draft-placeholder-filler) echo "curl tar" ;;
     ppt-svg-designer) echo "curl tar python3" ;;
+    ppt-page-selector) echo "curl tar" ;;
     *)                    echo "curl tar" ;;
   esac
 }
@@ -387,3 +389,4 @@ echo "  - scientific-drawing： \"帮我画一张架构图\""
 echo "  - writing-style-check：\"帮我检查写作风格\""
 echo "  - draft-placeholder-filler：\"填充占位符\""
 echo "  - ppt-svg-designer：\"按模板画 PPT 配图\""
+echo "  - ppt-page-selector：\"帮我找一页讲风险兜底的模板\""

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT Page Selector"
+  short_description: "Pick the closest library page by purpose, then hand off to ppt-svg-designer"
+  default_prompt: "Use $ppt-page-selector to choose the best template page for my slide, then hand off to ppt-svg-designer."
