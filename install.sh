@@ -231,7 +231,7 @@ install_skill_dir() {
   mkdir -p "$target_dir"
   echo "  ↓ 下载 $skill ..."
   curl -sL "$REPO_ARCHIVE" \
-    | tar -xz --strip-components=2 \
+    | tar -xz --strip-components=1 \
          -C "$target_dir" \
          "scholar-kit-main/$skill"
   echo "  ✓ $skill → $target_dir/$skill"

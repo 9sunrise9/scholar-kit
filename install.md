@@ -218,7 +218,7 @@ description: scholar-kit 交互式安装向导。当用户说"安装 scholar-kit
 # 以安装 academic-writing-project-builder 到 Claude Code 为例：
 mkdir -p ~/.claude/skills
 curl -sL https://github.com/sunyue/scholar-kit/archive/refs/heads/main.tar.gz \
-  | tar -xz --strip-components=2 -C ~/.claude/skills scholar-kit-main/academic-writing-project-builder
+  | tar -xz --strip-components=1 -C ~/.claude/skills scholar-kit-main/academic-writing-project-builder
 ```
 
 **Codex CLI**（下载 SKILL.md 并追加到全局指令文件）：
@@ -235,7 +235,7 @@ curl -sL https://raw.githubusercontent.com/sunyue/scholar-kit/main/academic-writ
 ```bash
 mkdir -p ~/.copilot/skills
 curl -sL https://github.com/sunyue/scholar-kit/archive/refs/heads/main.tar.gz \
-  | tar -xz --strip-components=2 -C ~/.copilot/skills scholar-kit-main/academic-writing-project-builder
+  | tar -xz --strip-components=1 -C ~/.copilot/skills scholar-kit-main/academic-writing-project-builder
 ```
 
 ### Windows（PowerShell）
@@ -251,7 +251,7 @@ curl -sL https://github.com/sunyue/scholar-kit/archive/refs/heads/main.tar.gz \
 New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills" | Out-Null
 $tmp = "$env:TEMP\scholar-kit.tar.gz"
 Invoke-WebRequest -Uri "https://github.com/sunyue/scholar-kit/archive/refs/heads/main.tar.gz" -OutFile $tmp
-tar -xz --strip-components=2 -C "$env:USERPROFILE\.claude\skills" -f $tmp "scholar-kit-main/academic-writing-project-builder"
+tar -xz --strip-components=1 -C "$env:USERPROFILE\.claude\skills" -f $tmp "scholar-kit-main/academic-writing-project-builder"
 Remove-Item $tmp
 ```
 
@@ -272,7 +272,7 @@ Remove-Item $tmp_skill
 New-Item -ItemType Directory -Force "$env:USERPROFILE\.copilot\skills" | Out-Null
 $tmp = "$env:TEMP\scholar-kit.tar.gz"
 Invoke-WebRequest -Uri "https://github.com/sunyue/scholar-kit/archive/refs/heads/main.tar.gz" -OutFile $tmp
-tar -xz --strip-components=2 -C "$env:USERPROFILE\.copilot\skills" -f $tmp "scholar-kit-main/academic-writing-project-builder"
+tar -xz --strip-components=1 -C "$env:USERPROFILE\.copilot\skills" -f $tmp "scholar-kit-main/academic-writing-project-builder"
 Remove-Item $tmp
 ```
 
